@@ -152,3 +152,10 @@ const x4 = Symbol();
 const y4 = Symbol();
 console.log(x4 === y4); // this will return false because each symbol is unique
 console.log(x4);
+
+
+let x5 = 0;
+x5 ??= 10;
+
+console.log(x5); // this will return 0 because is already initialized with a value of 0
+
